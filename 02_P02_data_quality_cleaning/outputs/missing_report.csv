@@ -1,0 +1,14 @@
+Column,Missing Values,Missing Percentage
+order_id,0,0.0
+order_date,0,0.0
+region,2,0.4158004158004158
+category,0,0.0
+product,0,0.0
+channel,0,0.0
+quantity,3,0.6237006237006237
+unit_price,0,0.0
+discount,2,0.4158004158004158
+sales,0,0.0
+profit,0,0.0
+delivery_days,0,0.0
+customer_satisfaction,0,0.0
